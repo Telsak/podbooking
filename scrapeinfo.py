@@ -65,7 +65,7 @@ def validate_picture(url):
 def get_profile(cname):
     n = 1
     last_valid = None
-    base = 'https://mittkonto.hv.se/public/bilder'
+    base = 'https://mittkonto.hv.se/account/images'
 
     while True:
         try:
